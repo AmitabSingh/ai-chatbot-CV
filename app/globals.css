@@ -30,3 +30,39 @@ textarea {
   scrollbar-width: thin;
   scrollbar-color: rgba(255, 255, 255, 0.18) transparent;
 }
+
+.justify-start .resume-preview {
+  background: #fff;
+  color: #222;
+  padding: 40px;
+  max-width: 850px;
+  margin: 20px auto;
+  border-radius: 8px;
+  font-family: Arial, sans-serif;
+}
+
+.justify-start .resume-preview h1 {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.justify-start .resume-preview h2 {
+  font-size: 18px;
+  border-bottom: 2px solid #222;
+  padding-bottom: 6px;
+  margin-top: 28px;
+}
+
+.justify-start .resume-preview h3 {
+  font-size: 16px;
+  margin-bottom: 4px;
+}
+
+.justify-start .resume-preview ul {
+  padding-left: 20px;
+}
+
+.justify-start .resume-preview li {
+  margin-bottom: 6px;
+}

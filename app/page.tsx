@@ -3,6 +3,9 @@
 
 import { useState } from "react";
 
+import ReactMarkdown from "react-markdown";
+import remarkGfm from "remark-gfm";
+
 import { requestAssistantReply } from "./lib/chat-api";
 import { autoResizeTextarea } from "./lib/textarea";
 
@@ -61,7 +64,7 @@ export default function Home() {
           <header className="flex items-center justify-between border-b border-white/8 px-4 py-4 backdrop-blur sm:px-6 lg:px-8">
             <div>
               <h1 className="mt-1 text-lg font-semibold text-white sm:text-xl">
-                Create your CV
+                ResumeAI - Your Career Storyteller
               </h1>
             </div>
           </header>
@@ -82,7 +85,12 @@ export default function Home() {
                           : "border border-white/8 bg-white/6 text-zinc-100"
                         }`}
                     >
-                      {message.content}
+                      <div className="resume-preview">
+                        <ReactMarkdown remarkPlugins={[remarkGfm]}>
+                          {message.content}
+                        </ReactMarkdown>
+                      </div>
+                      
                     </div>
                   </div>
                 ))}
